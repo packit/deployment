@@ -3,7 +3,7 @@
 profile: basic
 
 skip_list:
-  - yaml  # clashes with prettier
+  - yaml
 
 warn_list:
   - command-instead-of-module  # sometimes this is desired
