@@ -173,13 +173,13 @@ def move_repository(
 @cli.command(
     short_help=f"Moves all {STABLE_BRANCH}s interactively",
     help=f"""Interactively move the \'{STABLE_BRANCH}\' branch in all the
-    repositories, namely: {', '.join(REPOSITORIES)}.
+    repositories, namely: {", ".join(REPOSITORIES)}.
 
     REPOSITORIES are Git repositories cloned to repo store.
 
     Once the stable branches are moved, a blogpost template describing the
     work done in the last week is output. The entries are collected from
-    the following repositories: {', '.join(REPOS_FOR_BLOG)}.
+    the following repositories: {", ".join(REPOS_FOR_BLOG)}.
 
     Example:
 
@@ -288,7 +288,7 @@ def format_date(to_format: date) -> str:
 @cli.command(
     short_help="Create a blog post from commit messages.",
     help=f"""Create a blog post by collecting release notes from commit
-    messages of repositories of interest, namely: {', '.join(REPOS_FOR_BLOG)}.
+    messages of repositories of interest, namely: {", ".join(REPOS_FOR_BLOG)}.
 
     By default do this for the past week. Use --since and --till to gather
     release notes from some other period.""",
@@ -513,8 +513,8 @@ def update_monorepo_references(
 
 
 @cli.command(
-    short_help=f"Stalks Copr dependencies of a requested repository",
-    help=f"""Wait for the Copr dependencies of REPOSITORY.
+    short_help="Stalks Copr dependencies of a requested repository",
+    help="""Wait for the Copr dependencies of REPOSITORY.
 
     REPOSITORY is a Git repository cloned to repo store.
 
